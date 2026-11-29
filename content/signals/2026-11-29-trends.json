@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-29",
+  "analysis": {
+    "totalSignals": 1,
+    "topSignals": [
+      {
+        "source": "hackernews",
+        "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+        "excerpt": "",
+        "score": 45,
+        "comments": 16,
+        "matchedKeywords": [
+          "verifiable"
+        ],
+        "relevanceScore": 45,
+        "url": "https://danilafe.com/blog/verifiable_language/",
+        "timestamp": "2026-11-29T11:37:24.000Z"
+      }
+    ],
+    "topicClusters": [
+      {
+        "keyword": "verifiable",
+        "frequency": 1,
+        "status": "emerging"
+      }
+    ],
+    "emotionalSignals": [],
+    "sourceSummary": {
+      "reddit": 0,
+      "hackernews": 1
+    }
+  },
+  "contrarianTakes": null,
+  "rawSignalCount": 1,
+  "timestamp": "2026-11-29T16:32:57.723Z"
+}
